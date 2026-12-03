@@ -3,7 +3,7 @@ import './App.css'
 
 function App() {
 
-  const cars = ['Ertiga','Verna','Scorpio','Bolero','Safari','Baleno','Rangero'];
+  const cars = ['Ertiga','Verna','Scorpio','Bolero','Safari','Baleno','Rangerov'];
 
     const bikes = [
     {id: 1001, brand: 'FZ'},
